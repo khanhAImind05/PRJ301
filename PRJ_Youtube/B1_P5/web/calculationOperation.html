@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action="CalculatorOperationServlet" method="post"> 
+            First Number <input type="text" name="num1" required=""> </br>
+            Second Number <input type="text" name="num2" required=""> </br>
+          <!--   <input type="radio" name="op" value="+" >plus
+            <input type="radio" name="op" value="-">minus
+            <input type="radio" name="op" value="*">multiply
+            <input type="radio" name="op" value="/">divide  -->
+            
+          <select name="op">
+              <option value="+">plus</option>
+              <option value="-">minus</option>
+              <option value="*">multiply</option>
+              <option value="/">divide</option>
+          </select>
+            </br>
+            <input type="submit" value="Calculate">
+        </form>
+    </body>
+</html>

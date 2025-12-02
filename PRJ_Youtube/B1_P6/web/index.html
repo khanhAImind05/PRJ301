@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<!--
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/JSP_Servlet/Html.html to edit this template
+-->
+<html>
+    <head>
+        <title>TODO supply a title</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    </head>
+    <body>
+        <form action='SubjectServlet' method="post">
+            Enter name <input type="text" name='name' required="" style='width: 30%'><br><br>
+            Gender <input type="radio" name='gender' value='male' required='' style='accent-color: green'>Male
+            <input type="radio" name='gender' value='female' required='' style='accent-color: green'>Female<br><br>
+            Grade <input type='text' name='grade' style='width: 30%'><br><br>
+            Subject
+            <select name='subject' style='width: 25%'> 
+                <option value="PRJ301">PRJ301</option>
+                <option value="JPD301">JPD301</option>
+                <option value="PRN211">PRN211</option>
+            </select> <br></br>
+            <input type='submit' value='submit'>
+        </form>
+    </body>
+</html>

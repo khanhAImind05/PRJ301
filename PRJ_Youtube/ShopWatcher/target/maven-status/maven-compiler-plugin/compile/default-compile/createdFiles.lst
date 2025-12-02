@@ -1,0 +1,6 @@
+Controller\LoginServlet.class
+com\watchercompany\shopwatcher\JakartaRestConfiguration.class
+com\watchercompany\shopwatcher\resources\JakartaEE10Resource.class
+Controller\RegisterServlet.class
+com\watchercompany\shopwatcher\Model\Account.class
+Dal\AccountDAO.class
